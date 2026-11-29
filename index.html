@@ -4,11 +4,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tinker MC </title>
+  <title>TinkerMC | Manage Your Minecraft Server</title>
   <meta name="description"
-    content="Tinker Dash is a free desktop app for running Minecraft servers on your own hardware. Live console, players, world tools and one-command setup. No command line needed." />
+    content="Run Minecraft servers on your own hardware with Tinker Dash. Manage the live console, players, worlds and backups from a free desktop app." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0a0b0d" />
+  <link rel="canonical" href="https://tinkermc.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tinker MC" />
+  <meta property="og:title" content="Tinker Dash | Manage Your Minecraft Server" />
+  <meta property="og:description"
+    content="Run Minecraft servers on your own hardware. Manage the live console, players, worlds and backups from a free desktop app." />
+  <meta property="og:url" content="https://tinkermc.com/" />
+  <meta property="og:image" content="https://tinkermc.com/assets/images/tinker/console.png" />
+  <meta property="og:image:alt" content="Tinker Dash displaying a live Minecraft server console" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tinker Dash | Manage Your Minecraft Server" />
+  <meta name="twitter:description"
+    content="Run Minecraft servers on your own hardware with a free desktop app for console, players, worlds and backups." />
+  <meta name="twitter:image" content="https://tinkermc.com/assets/images/tinker/console.png" />
   <link rel="icon" href="assets/images/tinker/wrench.png" />
   <link rel="stylesheet" href="./src/css/tailwind.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Tinker MC",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "url": "https://tinkermc.com/",
+      "image": "https://tinkermc.com/assets/images/tinker/console.png",
+      "description": "A desktop app for managing Minecraft servers on your own hardware, with a live console, player controls, world tools and backups."
+    }
+  </script>
 </head>
 
 <body class="bg-ink text-white antialiased selection:bg-tinker/30">
@@ -17,49 +45,63 @@
     <div class="mx-auto flex h-16 max-w-[1180px] items-center justify-between px-5">
       <a href="#top" class="flex items-center gap-2 text-xl font-extrabold tracking-tight">
         <img src="assets/images/tinker/wrench.png" alt="" class="h-6 w-6" />
-        Tinker
+        TinkerMC
       </a>
 
       <nav class="hidden items-center gap-8 text-sm font-medium text-mute md:flex">
-        <a href="#features" class="hover:text-white">Features</a>
-        <a href="#how" class="hover:text-white">How it works</a>
-        <a href="#plus" class="hover:text-white">Plus</a>
-        <a href="#team" class="hover:text-white">Team</a>
-        <a href="#faq" class="hover:text-white">FAQ</a>
+        <a href="#features" class="inline-flex items-center gap-1.5 hover:text-white">
+          <span class="tk-icon i-lightning-fill text-base" aria-hidden="true"></span>Features
+        </a>
+        <a href="#plans" class="inline-flex items-center gap-1.5 hover:text-white">
+          <span class="tk-icon i-plus-sparkle text-base" aria-hidden="true"></span>Plans
+        </a>
+        <a href="#team" class="inline-flex items-center gap-1.5 hover:text-white">
+          <span class="tk-icon i-team text-base" aria-hidden="true"></span>Team
+        </a>
+        <a href="#faq" class="inline-flex items-center gap-1.5 hover:text-white">
+          <span class="tk-icon i-question-mark text-base" aria-hidden="true"></span>FAQ
+        </a>
+        <a href="https://docs.tinkermc.com" data-docs-link class="inline-flex items-center gap-1.5 hover:text-white">
+          <span class="tk-icon i-menu-book text-base" aria-hidden="true"></span>Docs
+        </a>
       </nav>
 
       <div class="flex items-center gap-3">
         <a href="https://discord.gg/4uEMPGrCET" target="_blank" rel="noopener noreferrer"
-          class="hidden rounded-lg border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] px-4 py-2 text-sm font-bold text-white shadow-[0_8px_24px_-6px_rgba(1,115,212,0.5)] transition sm:inline-flex">
-          Apply for Beta
+          class="hidden items-center gap-2 rounded-lg border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] px-4 py-2 text-sm font-bold text-white shadow-[0_8px_24px_-6px_rgba(1,115,212,0.5)] transition sm:inline-flex">
+          <span class="tk-icon i-beaker text-base" aria-hidden="true"></span>Apply for Beta
         </a>
         <button type="button"
           class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-line md:hidden"
           aria-label="Open menu" aria-expanded="false" data-menu-button>
           <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round">
+            stroke-linecap="round" aria-hidden="true" data-menu-open-icon>
             <path d="M4 7h16M4 12h16M4 17h16" />
           </svg>
+          <span class="tk-icon i-close hidden text-lg" aria-hidden="true" data-menu-close-icon></span>
         </button>
       </div>
     </div>
 
-    <nav class="hidden border-t border-line bg-ink/95 px-5 py-4 text-base font-medium backdrop-blur md:hidden"
+    <nav class="hidden max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-line bg-ink/95 px-5 py-3 text-base font-medium backdrop-blur md:hidden"
       data-menu>
-      <a href="#features" class="block py-2 text-mute hover:text-white">Features</a>
-      <a href="#how" class="block py-2 text-mute hover:text-white">How it works</a>
-      <a href="#plus" class="block py-2 text-mute hover:text-white">Plus</a>
-      <a href="#team" class="block py-2 text-mute hover:text-white">Team</a>
-      <a href="#faq" class="block py-2 text-mute hover:text-white">FAQ</a>
+      <a href="#features" class="block py-3 text-mute hover:text-white">Features</a>
+      <a href="#how" class="block py-3 text-mute hover:text-white">How it works</a>
+      <a href="#plans" class="block py-3 text-mute hover:text-white">Plans</a>
+      <a href="#team" class="block py-3 text-mute hover:text-white">Team</a>
+      <a href="#faq" class="block py-3 text-mute hover:text-white">FAQ</a>
+      <a href="https://docs.tinkermc.com" data-docs-link class="flex items-center gap-2 py-3 text-mute hover:text-white">
+        <span class="tk-icon i-menu-book" aria-hidden="true"></span>Docs
+      </a>
       <a href="https://discord.gg/4uEMPGrCET" target="_blank" rel="noopener noreferrer"
-        class="mt-2 block rounded-lg border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] px-4 py-2 text-center font-bold text-white shadow-[0_8px_24px_-6px_rgba(1,115,212,0.5)]">Apply
-        for Beta</a>
+        class="mt-3 flex items-center justify-center gap-2 rounded-lg border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] px-4 py-3 text-center font-bold text-white shadow-[0_8px_24px_-6px_rgba(1,115,212,0.5)]"><span
+          class="tk-icon i-beaker" aria-hidden="true"></span>Apply for Beta</a>
     </nav>
   </header>
 
   <main>
     <!-- ====== Hero -->
-    <section class="relative overflow-hidden pt-36 pb-20 sm:pt-44">
+    <section class="relative overflow-hidden pt-28 pb-16 sm:pt-44 sm:pb-20">
       <div class="tk-grid pointer-events-none absolute inset-0"></div>
       <div
         class="pointer-events-none absolute top-24 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-tinker/15 blur-[120px]">
@@ -68,35 +110,28 @@
       <div class="relative mx-auto max-w-[1180px] px-5 text-center">
         <h1
           class="mx-auto max-w-[1000px] text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl lg:text-7xl">
-          Run your Minecraft servers
-          <span class="text-tinker">from your desktop.</span>
+          Manage your Minecraft server
+          <span class="text-tinker">without the command line.</span>
         </h1>
-        <p class="mx-auto mt-6 max-w-[620px] text-lg leading-relaxed text-mute">
-          Turn an old PC into a server box. Tinker Dash gives you a live console, player controls and world tools
-          in one app, so you never have to SSH in or edit config files by hand.
+        <p class="mx-auto mt-6 max-w-[620px] text-base leading-relaxed text-mute sm:text-lg">
+          Self-host a Minecraft server in minutes with TinkerMC. TinkerMC supplies a suite of tools to make
+          managing your server extremely intuitive.
         </p>
 
-        <div id="download" class="mt-9 flex flex-wrap items-center justify-center gap-3 scroll-mt-28">
+        <div id="download"
+          class="mx-auto mt-9 flex max-w-[360px] scroll-mt-28 flex-col items-stretch justify-center gap-3 sm:max-w-none sm:flex-row sm:items-center">
           <a href="https://discord.gg/4uEMPGrCET" target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-2.5 rounded-xl border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] px-6 py-3.5 text-base font-bold text-white shadow-[0_8px_30px_-6px_rgba(1,115,212,0.5)] transition">
-            Apply for Beta Testing
+            class="inline-flex items-center justify-center gap-2.5 rounded-xl border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] px-6 py-3.5 text-base font-bold text-white shadow-[0_8px_30px_-6px_rgba(1,115,212,0.5)] transition">
+            <img src="assets/images/icons/subframe/beaker.svg" alt="" aria-hidden="true" class="h-5 w-5" />Apply for Beta Testing
           </a>
-          <a href="#how"
-            class="inline-flex items-center gap-2 rounded-xl border border-line bg-ink-2 px-6 py-3.5 text-base font-semibold text-white transition hover:border-mute/50">
-            Documentation
+          <a href="https://docs.tinkermc.com" data-docs-link
+            class="inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-ink-2 px-6 py-3.5 text-base font-semibold text-white transition hover:border-mute/50">
+            <span class="tk-icon i-menu-book text-lg text-white" aria-hidden="true"></span>Docs
           </a>
-        </div>
-
-        <div class="relative mx-auto mt-16 max-w-[1040px]">
-          <div class="rounded-2xl border border-line bg-ink-2 p-2">
-            <div class="flex items-center gap-1.5 px-3 pt-1.5 pb-2.5">
-              <span class="h-2.5 w-2.5 rounded-full bg-line"></span>
-              <span class="h-2.5 w-2.5 rounded-full bg-line"></span>
-              <span class="h-2.5 w-2.5 rounded-full bg-line"></span>
-            </div>
-            <img src="assets/images/tinker/console.png" alt="The Tinker Dash console showing a live NeoForge server log"
-              class="aspect-[16/10] w-full rounded-xl border border-line object-cover object-top" />
-          </div>
+          <a href="#try" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-ink-2 px-6 py-3.5 text-base font-semibold text-white transition hover:border-mute/50">
+            <img src="assets/images/icons/subframe/round-play-arrow.svg" alt="" aria-hidden="true" class="h-5 w-5" />Try in Browser
+          </a>
         </div>
       </div>
     </section>
@@ -104,63 +139,56 @@
     <!-- ====== Supports strip -->
     <section class="border-y border-line bg-ink-2/60">
       <div
-        class="mx-auto flex max-w-[1180px] flex-wrap items-center justify-center gap-x-10 gap-y-3 px-5 py-6 font-mono text-sm text-mute">
+        class="mx-auto flex max-w-[1180px] flex-wrap items-center justify-center gap-x-6 gap-y-2 px-5 py-5 font-mono text-xs sm:gap-x-10 sm:py-6 sm:text-sm text-mute">
         <span class="text-white/80">Works with</span>
         <span>Vanilla</span>
         <span>Paper</span>
         <span>Fabric</span>
         <span>NeoForge</span>
-        <span class="text-line">|</span>
+        <span class="hidden text-line sm:inline">|</span>
         <span>Import from Crafty Controller</span>
       </div>
     </section>
 
     <!-- ====== Features -->
-    <section id="features" class="scroll-mt-16 py-24">
+    <section id="features" class="scroll-mt-16 py-16 sm:py-24">
       <div class="mx-auto max-w-[1180px] px-5">
         <div class="max-w-[640px]">
           <h2 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Manage the server.<br />Play the game.</h2>
-          <p class="mt-4 max-w-[560px] text-lg text-mute">Tinker puts your console, players, worlds and settings in one
+          <p class="mt-4 max-w-[560px] text-base text-mute sm:text-lg">Tinker puts your console, players, worlds and settings in one
             place. No SSH or config-file editing required.</p>
         </div>
 
-        <div class="mt-14 grid gap-4 lg:grid-cols-3">
+        <div class="mt-10 grid gap-4 sm:mt-14 md:grid-cols-2 lg:grid-cols-3">
           <!-- Console (wide) -->
-          <article class="rounded-2xl border border-line bg-ink-2 p-7 lg:col-span-2">
+          <article class="rounded-2xl border border-line bg-ink-2 p-5 sm:p-7 md:col-span-2">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-tinker/15 text-tinker">
-              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="m5 8 4 4-4 4M12 16h7" />
-              </svg>
+              <span class="tk-icon i-terminal text-[22px]" aria-hidden="true"></span>
             </div>
             <h3 class="mt-5 text-xl font-bold">Live console</h3>
             <p class="mt-2 max-w-[520px] text-mute">
               Watch your server's log as it happens, colour-coded by type. Filter warnings and errors, search,
               copy or download it. Re-run past commands and save your own one-click quick commands.
             </p>
-            <div class="mt-6 overflow-hidden rounded-xl border border-line bg-ink p-4 font-mono text-[13px] leading-6">
-              <p><span class="text-mute">[14:02:16]</span> <span class="text-tinker">[Server/INFO]</span> Done (12.4s)!
-                For help, type "help"</p>
-              <p><span class="text-mute">[14:05:42]</span> <span class="text-tinker">[Server/INFO]</span> CanBeGold
-                joined the game</p>
-              <p class="text-amber-300"><span class="text-mute">[14:12:37]</span> [Server/WARN] Can't keep up! Running
-                2034ms behind</p>
+            <div class="mt-6 overflow-x-auto rounded-xl border border-line bg-ink p-3 font-mono text-[11px] leading-5 sm:p-4 sm:text-[13px] sm:leading-6">
+              <div class="tk-console-output" data-console-output role="log" aria-live="off" aria-label="Sample Minecraft server console">
+                <p><span class="text-mute">[14:02:16]</span> <span class="text-tinker">[Server/INFO]</span> Starting Minecraft server on *:25565</p>
+                <p><span class="text-mute">[14:02:18]</span> <span class="text-tinker">[Server/INFO]</span> Preparing level "world"</p>
+                <p><span class="text-mute">[14:02:20]</span> <span class="text-tinker">[Server/INFO]</span> Done (4.2s)! For help, type "help"</p>
+                <p><span class="text-mute">[14:05:42]</span> <span class="text-tinker">[Server/INFO]</span> CanBeGold joined the game</p>
+              </div>
               <p class="mt-2 text-white"><span class="text-tinker">&gt;</span> save-all<span
-                  class="ml-0.5 inline-block h-4 w-2 translate-y-0.5 animate-pulse bg-tinker"></span></p>
+                  class="tk-console-cursor ml-0.5 inline-block h-4 w-2 translate-y-0.5 animate-pulse bg-tinker"></span></p>
             </div>
           </article>
 
           <!-- Players -->
-          <article class="rounded-2xl border border-line bg-ink-2 p-7">
+          <article class="rounded-2xl border border-line bg-ink-2 p-5 sm:p-7">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-tinker/15 text-tinker">
-              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="9" cy="8" r="3.5" />
-                <path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6" />
-              </svg>
+              <span class="tk-icon i-people text-[22px]" aria-hidden="true"></span>
             </div>
             <h3 class="mt-5 text-xl font-bold">Players</h3>
-            <p class="mt-2 text-mute">See who's online. Kick, ban and unban, give operator, manage the whitelist, and
+            <p class="mt-2 text-mute">See who's online. Kick, ban, timeout, give operator, manage the whitelist, and
               keep private notes on each player.</p>
             <ul class="mt-6 space-y-2 text-sm">
               <li class="flex items-center justify-between rounded-lg border border-tinker/30 bg-tinker/5 px-3 py-2">
@@ -177,12 +205,9 @@
           </article>
 
           <!-- Create & import -->
-          <article class="rounded-2xl border border-line bg-ink-2 p-7">
+          <article class="rounded-2xl border border-line bg-ink-2 p-5 sm:p-7">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-tinker/15 text-tinker">
-              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round">
-                <path d="M12 5v14M5 12h14" />
-              </svg>
+              <span class="tk-icon i-add text-[22px]" aria-hidden="true"></span>
             </div>
             <h3 class="mt-5 text-xl font-bold">Create or import servers</h3>
             <p class="mt-2 text-mute">Pick Vanilla, Paper or Fabric and a version, and Tinker downloads and sets it up.
@@ -190,68 +215,34 @@
           </article>
 
           <!-- World -->
-          <article class="rounded-2xl border border-line bg-ink-2 p-7">
+          <article class="rounded-2xl border border-line bg-ink-2 p-5 sm:p-7">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-tinker/15 text-tinker">
-              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
-              </svg>
+              <span class="tk-icon i-compass text-[22px]" aria-hidden="true"></span>
             </div>
             <h3 class="mt-5 text-xl font-bold">World tools</h3>
             <p class="mt-2 text-mute">Copy your seed, set the world border, and pre-generate chunks with Chunky. You can
               pause and resume it and watch live progress.</p>
           </article>
 
-          <!-- Safe -->
-          <article class="rounded-2xl border border-line bg-ink-2 p-7">
+          <!-- Marketplace -->
+          <article class="rounded-2xl border border-line bg-ink-2 p-5 sm:p-7">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-tinker/15 text-tinker">
-              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />
-                <path d="m9 12 2 2 4-4" />
-              </svg>
+              <span class="tk-icon i-shopping-basket text-[22px]" aria-hidden="true"></span>
             </div>
-            <h3 class="mt-5 text-xl font-bold">Never lose a world</h3>
-            <p class="mt-2 text-mute">Start, stop and restart in one click. Tinker warns you when players are online and
-              always saves before stopping, even when the server PC shuts down.</p>
+            <h3 class="mt-5 text-xl font-bold">Tinker Marketplace</h3>
+            <p class="mt-2 text-mute">Browse community worlds from Planet Minecraft and other creators, then bring them
+              straight into your server. Add a Build Battle arena, PvP map, or a new adventure in a few clicks.</p>
           </article>
         </div>
-
-        <p class="mt-6 text-sm text-mute">Next: Modrinth modpacks, a file editor and user roles.</p>
-      </div>
-    </section>
-
-    <!-- ====== Screenshots -->
-    <section class="pb-24">
-      <div class="mx-auto grid max-w-[1180px] gap-6 px-5 md:grid-cols-2">
-        <figure>
-          <div class="overflow-hidden rounded-2xl border border-line bg-ink-2 p-2">
-            <img src="assets/images/tinker/server.png"
-              alt="The Server tab with start, stop and restart controls and server settings"
-              class="aspect-[5/4] w-full rounded-xl object-cover object-top" loading="lazy" />
-          </div>
-          <figcaption class="mt-3 text-sm text-mute"><span class="font-semibold text-white">Server.</span> Live CPU,
-            memory, players and uptime, plus your most-used settings.</figcaption>
-        </figure>
-        <figure>
-          <div class="overflow-hidden rounded-2xl border border-line bg-ink-2 p-2">
-            <img src="assets/images/tinker/players.png"
-              alt="The Players tab showing online players and moderation tools"
-              class="aspect-[5/4] w-full rounded-xl object-cover object-top" loading="lazy" />
-          </div>
-          <figcaption class="mt-3 text-sm text-mute"><span class="font-semibold text-white">Players.</span> Everyone
-            who's joined, their status, and moderation in one click.</figcaption>
-        </figure>
       </div>
     </section>
 
     <!-- ====== How it works -->
-    <section id="how" class="scroll-mt-16 border-y border-line bg-ink-2/50 py-24">
+    <section id="how" class="scroll-mt-16 border-y border-line bg-ink-2/50 py-16 sm:py-24">
       <div class="mx-auto max-w-[1180px] px-5">
         <div class="max-w-[640px]">
           <h2 class="text-3xl font-extrabold tracking-tight sm:text-5xl">How it Works</h2>
-          <p class="mt-4 text-lg text-mute">
+          <p class="mt-4 text-base text-mute sm:text-lg">
             <span class="text-white">Tinker Dash</span> is the app on your PC where you click and manage.
             <span class="text-white">Tinker Agent</span> runs on your server PC and does the work. One Agent can run
             many servers, and the same computer can run the Agent, Dash, and play the server at the same time.
@@ -260,15 +251,15 @@
 
         <!-- Diagram -->
         <div
-          class="mt-12 grid items-center gap-4 rounded-2xl border border-line bg-ink p-6 md:grid-cols-[1fr_auto_1fr]">
+          class="mt-10 grid items-center gap-4 rounded-2xl border border-line bg-ink p-4 sm:mt-12 sm:p-6 md:grid-cols-[1fr_auto_1fr]">
           <div class="rounded-xl border border-line bg-ink-2 p-5">
-            <div class="flex items-center gap-1.5">
-              <img src="assets/images/icons/baseline-desktop-mac.svg" class="w-2.75 h-2.75" alt="Server icon"></img>
-              <p class=" text-lg font-bold">Tinker Dash</p>
+            <div class="flex items-center gap-2">
+              <span class="tk-icon i-window-with-text text-lg text-tinker" aria-hidden="true"></span>
+              <p class="text-lg font-bold">Tinker Dash</p>
             </div>
             <p class="mt-1 text-sm text-mute">Console, players, world, settings</p>
           </div>
-          <div class="flex flex-col items-center px-4 font-mono text-xs text-tinker">
+          <div class="flex flex-col items-center px-4 py-1 text-center font-mono text-xs text-tinker">
             <span class="hidden md:inline">───── commands ────▶</span>
             <span class="hidden md:inline">◀──── live data ─────</span>
             <span class="md:hidden">▼ commands · live data ▲</span>
@@ -276,112 +267,161 @@
             <span class="mt-1 text-mute">(can be same machine)</span>
           </div>
           <div class="rounded-xl border border-line bg-ink-2 p-5">
-            <div class="flex items-center gap-1.5">
-              <img src="assets/images/icons/round-server-x2.svg" class="w-2.75 h-2.75" alt="Server icon"></img>
-              <p class=" text-lg font-bold">Tinker Agent</p>
+            <div class="flex items-center gap-2">
+              <span class="tk-icon i-server text-lg text-tinker" aria-hidden="true"></span>
+              <p class="text-lg font-bold">Tinker Agent</p>
             </div>
             <p class="mt-1 text-sm text-mute">Runs your Minecraft servers 24/7</p>
           </div>
         </div>
 
         <ol class="mt-6 grid gap-4 md:grid-cols-3">
-          <li class="rounded-2xl border border-line bg-ink p-7">
-            <span class="font-mono text-sm text-tinker">01</span>
+          <li class="rounded-2xl border border-line bg-ink p-5 sm:p-7">
+            <div class="flex items-center justify-between"><span class="font-mono text-sm text-tinker">01</span><span class="tk-icon i-download text-xl text-mute" aria-hidden="true"></span></div>
             <h3 class="mt-3 text-lg font-bold">Install the Agent</h3>
             <p class="mt-2 text-sm text-mute">One command sets up the server PC: Java, the always-on service, the
               firewall and a password. An old PC works great.</p>
           </li>
-          <li class="rounded-2xl border border-line bg-ink p-7">
-            <span class="font-mono text-sm text-tinker">02</span>
+          <li class="rounded-2xl border border-line bg-ink p-5 sm:p-7">
+            <div class="flex items-center justify-between"><span class="font-mono text-sm text-tinker">02</span><span class="tk-icon i-wifi text-xl text-mute" aria-hidden="true"></span></div>
             <h3 class="mt-3 text-lg font-bold">Connect Dash</h3>
             <p class="mt-2 text-sm text-mute">Open Tinker Dash and enter the address and token the installer gave you.
               Dash remembers it and reconnects on its own.</p>
           </li>
-          <li class="rounded-2xl border border-line bg-ink p-7">
-            <span class="font-mono text-sm text-tinker">03</span>
+          <li class="rounded-2xl border border-line bg-ink p-5 sm:p-7">
+            <div class="flex items-center justify-between"><span class="font-mono text-sm text-tinker">03</span><span class="tk-icon i-play-arrow text-xl text-mute" aria-hidden="true"></span></div>
             <h3 class="mt-3 text-lg font-bold">Press Start</h3>
             <p class="mt-2 text-sm text-mute">Create a new server or import one you already have, accept the Minecraft
               EULA, and you're live.</p>
           </li>
         </ol>
+
+        <!-- Docs callout -->
+        <a href="https://docs.tinkermc.com" data-docs-link
+          class="group mt-6 flex flex-col gap-4 rounded-2xl border border-tinker/30 bg-tinker/5 p-5 transition hover:border-tinker/60 hover:bg-tinker/10 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+          <div class="flex items-center gap-4">
+            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-tinker/15 text-tinker">
+              <span class="tk-icon i-menu-book text-[22px]" aria-hidden="true"></span>
+            </span>
+            <div>
+              <p class="text-lg font-bold">Still confused? Read the Docs</p>
+              <p class="mt-0.5 text-sm text-mute">Step-by-step guides for installing the Agent, connecting Dash and running your first server.</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-2 self-start rounded-lg bg-tinker px-4 py-2.5 text-sm font-bold text-ink sm:self-auto">
+            Open the Docs
+            <span class="tk-icon i-arrow-forward transition-transform group-hover:translate-x-0.5" aria-hidden="true"></span>
+          </span>
+        </a>
       </div>
     </section>
 
-    <!-- ====== Plus / pricing -->
-    <section id="plus" class="scroll-mt-16 py-24">
+    <!-- ====== Pricing -->
+    <section id="plans" class="scroll-mt-16 py-16 sm:py-24">
       <div class="mx-auto max-w-[1180px] px-5">
         <div class="mx-auto max-w-[640px] text-center">
-          <h2 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Free to run. Plus if you want more.</h2>
-          <p class="mt-4 text-lg text-mute">Everything above is free. Plus adds extras for running a server with
-            friends.</p>
+          <h2 class="text-3xl font-extrabold tracking-tight sm:text-5xl">Free to start. More when you need it.</h2>
+          <p class="mt-4 text-base text-mute sm:text-lg">Manage your server for free, unlock premium desktop features
+            with a one-time purchase, or add hosted services with Tinker Cloud.</p>
         </div>
 
-        <div class="mx-auto mt-14 grid max-w-[920px] gap-6 md:grid-cols-2">
-          <div class="rounded-2xl border border-line bg-ink-2 p-8">
-            <h3 class="text-lg font-bold">Tinker Basic</h3>
-            <p class="mt-4"><span class="text-5xl font-extrabold">$0</span><span class="text-mute"> forever</span></p>
-            <ul class="mt-8 space-y-3 text-sm">
-              <li class="flex gap-3"><span class="text-tinker">✓</span>Tinker Dash and Tinker Agent</li>
-              <li class="flex gap-3"><span class="text-tinker">✓</span>Unlimited servers</li>
-              <li class="flex gap-3"><span class="text-tinker">✓</span>Live console, players and world tools</li>
-              <li class="flex gap-3"><span class="text-tinker">✓</span>Create and import servers</li>
-              <li class="flex gap-3"><span class="text-tinker">✓</span>Up to 10 smart backups</li>
-            </ul>
+        <div class="tk-plan-grid mx-auto mt-4 grid max-w-[1180px] gap-6 sm:mt-14 md:grid-cols-2 lg:grid-cols-3">
+          <article class="tk-basic-gradient flex flex-col rounded-2xl border border-tinker/30 p-6 sm:p-8 hover:glow">
+            <p class="mt-3"><span class="text-5xl font-extrabold">$0</span><span class="text-mute"> forever</span></p>
+            <h3 class="mt-3 flex items-center text-2xl font-bold">
+              <span class="text-xl" aria-hidden="true"></span>Tinker Basic
+            </h3>
+            <p class="tk-plan-copy mt-3 text-sm text-mute">
+              <span>Manage your server locally,</span>
+              <span>free forever.</span>
+            </p>
+            <ul class="mt-6 space-y-3 text-sm">
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-tinker" aria-hidden="true"></span>Modrinth shared instance</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-tinker" aria-hidden="true"></span>Plus role in Discord</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-tinker" aria-hidden="true"></span>Priority contact with team members, and Tinker Help AI</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-tinker" aria-hidden="true"></span>Advanced server management options</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-tinker" aria-hidden="true"></span>Premium interface customization</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-tinker" aria-hidden="true"></span>Alerts and notifications for iOS/Android</li>
+              <li class="spacer"> </li>
+            </ul> 
             <a href="https://discord.gg/4uEMPGrCET" target="_blank" rel="noopener noreferrer"
-              class="mt-8 block rounded-xl border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] py-3 text-center font-bold text-white shadow-[0_8px_24px_-6px_rgba(1,115,212,0.5)] transition">Apply
-              for Beta</a>
-          </div>
+              class="mt-auto flex items-center justify-center gap-2 rounded-xl border border-[#0173D4] bg-gradient-to-b from-[#00c6ff] to-[#0072ff] py-3 text-center font-bold text-white shadow-[0_8px_24px_-6px_rgba(1,115,212,0.5)] transition"><span
+                class="tk-icon i-beaker" aria-hidden="true"></span>Apply for Beta</a>
+          </article>
 
-          <div class="tk-plus-glow relative rounded-2xl bg-gradient-to-b from-plus/15 to-ink-2 p-8">
-            <span class="absolute top-6 right-6 rounded-full bg-plus/20 px-2.5 py-1 font-mono text-xs text-plus-soft">1
-              week free</span>
-            <h3 class="text-lg font-bold text-plus-soft">Tinker Plus</h3>
-            <p class="mt-4"><span class="text-5xl font-extrabold">$4.99</span><span class="text-mute"> / month</span>
+          <article class="tk-plus-glow tk-plus-border flex flex-col rounded-2xl border bg-gradient-to-b from-plus/15 to-ink-2 p-6 sm:p-8">
+            <p class="mt-3"><span class="text-5xl font-extrabold">$19.99</span><span class="text-mute"> one time</span></p>
+            <h3 class="mt-3 flex items-center gap-2 text-2xl font-bold text-plus-soft">
+              <span class="tk-icon i-plus-sparkle text-xl" aria-hidden="true"></span>Tinker Plus
+            </h3>
+            <p class="tk-plan-copy mt-3 text-sm text-mute">
+              <span>Premium desktop features, beyond Free.</span>
+              <span>Pay once. Keep your version.</span>
             </p>
-            <ul class="mt-8 space-y-3 text-sm">
-              <li class="flex gap-3"><span class="text-plus-soft">✓</span><span><b>Connection Tunnel:</b> manage from
-                  anywhere, no open ports</span></li>
-              <li class="flex gap-3"><span class="text-plus-soft">✓</span><span><b>Shared public user:</b> give friends
-                  access with one link</span></li>
-              <li class="flex gap-3"><span class="text-plus-soft">✓</span><span><b>5 GB cloud backups</b> and unlimited
-                  smart backups</span></li>
-              <li class="flex gap-3"><span class="text-plus-soft">✓</span><span><b>Modrinth shared instance:</b> no more
-                  sending .mrpack files</span></li>
-              <li class="flex gap-3">
-                <span class="text-plus-soft">✓</span>
-                <span>Plus role in our <a href="https://discord.gg/9G9H4HdtJx"
-                    class="text-blue-500 underline hover:text-blue-400">Discord</a></span>
-              </li>
+            <ul class="mt-6 space-y-3 text-sm">
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-plus-soft" aria-hidden="true"></span>Modrinth shared instance</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-plus-soft" aria-hidden="true"></span>Plus role in Discord</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-plus-soft" aria-hidden="true"></span>Priority contact with team members, and Tinker Help AI</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-plus-soft" aria-hidden="true"></span>Advanced server management options</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-plus-soft" aria-hidden="true"></span>Premium interface customization</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base text-plus-soft" aria-hidden="true"></span>Alerts and notifications for iOS/Android</li>
             </ul>
-            <span
-              class="mt-8 block cursor-not-allowed rounded-xl border border-plus/40 py-3 text-center font-bold text-plus-soft">Coming
-              soon</span>
-            <p class="mt-3 text-center text-xs text-mute">Cancel anytime. Your servers keep working on the free plan.
+            <span class="mt-auto block rounded-xl border border-plus/40 py-3 text-center font-bold text-plus-soft">Coming soon</span>
+          </article>
+
+          <article class="tk-cloud-gradient tk-cloud-border flex flex-col rounded-2xl border p-6 sm:p-8">
+            <p class="mt-3"><span class="text-5xl font-extrabold">$5.99</span><span class="text-mute">/month</span></p>
+            <h3 class="mt-3 flex items-center gap-2 text-2xl font-bold tk-cloud">
+              <span class="tk-icon i-tinker-cloud text-xl" aria-hidden="true"></span>Tinker Cloud
+            </h3>
+            <p class="tk-plan-copy mt-3 text-sm text-mute">
+              <span>Useful cloud features, secured by us.</span>
+              <span>Monthly access requires Plus.</span>
             </p>
-          </div>
+            <ul class="mt-6 space-y-3 text-sm">
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base tk-cloud" aria-hidden="true"></span>Secure remote access through Tinker Cloud</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base tk-cloud" aria-hidden="true"></span>Cloud backups and storage allowance</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base tk-cloud" aria-hidden="true"></span>AI-Powered mod browsing</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base tk-cloud" aria-hidden="true"></span>Cloud-based diagnostics</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base tk-cloud" aria-hidden="true"></span>Remote file transfers</li>
+              <li class="flex gap-3"><span class="tk-icon i-check mt-0.5 text-base tk-cloud" aria-hidden="true"></span>Link your storage services</li>
+            </ul>
+            <span class="tk-cloud-border mt-auto block rounded-xl border py-3 text-center font-bold tk-cloud">Coming soon</span>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ====== FAQ -->
-    <section id="faq" class="scroll-mt-16 border-t border-line py-24">
-      <div class="mx-auto grid max-w-[1180px] gap-12 px-5 lg:grid-cols-[1fr_1.6fr]">
+    <section id="faq" class="scroll-mt-16 border-t border-line py-16 sm:py-24">
+      <div class="mx-auto grid max-w-[1180px] gap-8 px-5 lg:grid-cols-[1fr_1.6fr] lg:gap-12">
         <div>
           <p class="font-mono text-sm text-tinker">// faq</p>
           <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-5xl">Questions</h2>
-          <p class="mt-4 text-mute">Anything else? Ask us on Discord.</p>
+          <p class="mt-4 text-mute">Anything else? Ask us on Discord, or check the docs.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="https://discord.gg/9G9H4HdtJx" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-lg border border-line px-4 py-2.5 text-sm font-semibold transition hover:border-tinker hover:text-tinker"><span
+                class="tk-icon i-discord text-base" aria-hidden="true"></span>Discord</a>
+            <a href="https://docs.tinkermc.com" data-docs-link
+              class="inline-flex items-center gap-2 rounded-lg border border-line px-4 py-2.5 text-sm font-semibold transition hover:border-tinker hover:text-tinker"><span
+                class="tk-icon i-menu-book text-base" aria-hidden="true"></span>Docs</a>
+            <a href="#feature-request"
+              class="inline-flex items-center gap-2 rounded-lg border border-line px-4 py-2.5 text-sm font-semibold transition hover:border-tinker hover:text-tinker">
+              <span class="tk-icon i-plus-sparkle text-base" aria-hidden="true"></span>Request a feature</a>
+          </div>
         </div>
 
         <div class="divide-y divide-line border-y border-line">
           <details class="tk-faq group py-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">What do I need
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">What do I need
               to run Tinker?<span class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
             <p class="mt-3 text-mute">A Windows PC for Tinker Dash, and a Linux machine for Tinker Agent. An old PC
               works great. The Agent installs Java for you. Vanilla, Paper, Fabric and NeoForge servers are supported.
             </p>
           </details>
           <details class="tk-faq py-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">What's the
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">What's the
               difference between Dash and Agent?<span
                 class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
             <p class="mt-3 text-mute">Tinker Dash is the app on your PC where you click, browse and manage. Tinker Agent
@@ -389,158 +429,201 @@
               and the Agent does the work.</p>
           </details>
           <details class="tk-faq py-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">How is this
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">How is this
               different from other server panels?<span
                 class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
             <p class="mt-3 text-mute">Tinker is a desktop app, not a web panel you host and secure yourself. You get the
               console, players, world tools and server setup in one place, without touching the command line.</p>
           </details>
           <details class="tk-faq py-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Is Tinker
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">Is Tinker
               free?<span class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
-            <p class="mt-3 text-mute">Yes. Tinker Dash and Tinker Agent are free. Tinker Plus is an optional $4.99/month
-              upgrade with extras like the Connection Tunnel and cloud backups.</p>
+            <p class="mt-3 text-mute">Yes. Tinker Free is free forever and includes essential local server management.
+              Tinker Plus is a $19.99 one-time purchase for premium desktop features. Tinker Cloud is an optional
+              $5.99/month subscription and requires Tinker Plus.</p>
           </details>
           <details class="tk-faq py-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Can I move my
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">Is Tinker Plus a subscription?<span
+                class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
+            <p class="mt-3 text-mute">No. Tinker Plus is a one-time $19.99 purchase, and you keep the version you
+              purchased indefinitely. Tinker Cloud is a separate optional monthly subscription for hosted services.</p>
+          </details>
+          <details class="tk-faq py-5">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">What does Tinker Cloud include?<span
+                class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
+            <p class="mt-3 text-mute">Tinker Cloud is $5.99/month and requires Tinker Plus. It includes secure remote
+              access, cloud backups and storage, AI-powered console explanations, cloud diagnostics, remote file
+              transfers and a cloud usage dashboard. The subscription is active while cloud services are used.</p>
+          </details>
+          <details class="tk-faq py-5">
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">Can I move my
               servers from Crafty Controller?<span
                 class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
             <p class="mt-3 text-mute">Yes. The Agent finds Crafty's servers automatically, or you can point it at any
               folder. It copies the server in and leaves the original untouched. Stop the server in Crafty first.</p>
           </details>
           <details class="tk-faq py-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">How do I
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">How do I
               manage my server when I'm away from home?<span
                 class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
-            <p class="mt-3 text-mute">Use Tailscale for free, or turn on the Connection Tunnel with Tinker Plus. Never
-              open the Agent's port (7122) to the internet.</p>
+            <p class="mt-3 text-mute">Use Tailscale for free, or use Tinker Cloud for secure remote access. Cloud
+              requires Tinker Plus and an active $5.99/month subscription. Never open the Agent's port (7122) to the
+              internet.</p>
           </details>
           <details class="tk-faq py-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-6 text-lg font-semibold">Are you
+            <summary class="flex cursor-pointer items-center justify-between gap-6 text-base font-semibold sm:text-lg">Are you
               affiliated with Mojang or Microsoft?<span
                 class="tk-faq-icon text-2xl text-tinker transition-transform">+</span></summary>
             <p class="mt-3 text-mute">No. Tinker is an independent project and isn't affiliated with or endorsed by
               Mojang or Microsoft.</p>
           </details>
+          
         </div>
       </div>
     </section>
 
+    <!-- ====== Feature request -->
+    <section id="feature-request" class="scroll-mt-16 border-t border-line py-16 sm:py-24">
+      <div class="mx-auto grid max-w-[1180px] gap-8 px-5 lg:grid-cols-[1fr_1.2fr] lg:gap-12">
+        <div>
+          <p class="font-mono text-sm text-tinker">// feature request</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-5xl">Help shape Tinker.</h2>
+          <p class="mt-4 text-mute">Tell us what would make managing your server better. Share one idea at a time.</p>
+        </div>
+
+        <form class="rounded-2xl border border-line bg-ink-2 p-5 sm:p-7" data-feature-request-form>
+          <input type="hidden" name="formOpenedAt" data-form-opened-at />
+          <div class="space-y-5">
+            <div>
+              <label for="request-title" class="text-sm font-semibold">Feature title</label>
+              <input id="request-title" class="tk-form-control mt-2" name="title" type="text" minlength="4" maxlength="120"
+                required autocomplete="off" placeholder="What should Tinker be able to do?" />
+            </div>
+            <div>
+              <label for="request-description" class="text-sm font-semibold">Describe your idea</label>
+              <textarea id="request-description" class="tk-form-control mt-2" name="description" rows="5"
+                minlength="15" maxlength="2000" required
+                placeholder="What would this feature do, and how would it help you?"></textarea>
+            </div>
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="request-name" class="text-sm font-semibold">Name <span class="font-normal text-mute">(optional)</span></label>
+                <input id="request-name" class="tk-form-control mt-2" name="name" type="text" maxlength="60"
+                  autocomplete="name" placeholder="How should we credit you?" />
+              </div>
+              <div>
+                <label for="request-contact" class="text-sm font-semibold">Contact <span class="font-normal text-mute">(optional)</span></label>
+                <input id="request-contact" class="tk-form-control mt-2" name="contact" type="text" maxlength="120"
+                  autocomplete="off" placeholder="Discord or email" />
+              </div>
+            </div>
+            <div class="tk-honeypot" aria-hidden="true">
+              <label for="request-website">Website</label>
+              <input id="request-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+              <button type="submit" data-feature-request-submit
+                class="inline-flex items-center justify-center gap-2 rounded-lg bg-tinker px-5 py-3 font-bold text-ink transition hover:bg-tinker-soft disabled:cursor-not-allowed disabled:opacity-60">
+                <span class="tk-icon i-send" aria-hidden="true"></span>Submit request
+              </button>
+              <p class="text-sm text-mute" data-feature-request-status role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
     <!-- ====== Meet the team -->
-    <section id="team" class="scroll-mt-16 border-t border-line py-24">
+    <section id="team" class="scroll-mt-16 border-t border-line py-16 sm:py-24">
       <div class="mx-auto max-w-[1180px] px-5">
         <div class="mx-auto max-w-[640px] text-center">
           <p class="font-mono text-sm text-tinker">// meet the team</p>
           <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-5xl">The team behind Tinker</h2>
-          <p class="mt-4 text-lg text-mute">A small team making Minecraft servers easier to run.</p>
+          <p class="mt-4 text-base text-mute sm:text-lg">A small team making Minecraft servers easier to run.</p>
         </div>
 
-        <div class="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3">
-          <article class="rounded-2xl border border-line bg-ink-2 p-5 text-center">
+        <div class="mt-10 grid grid-cols-2 gap-3 sm:mt-14 sm:gap-4 lg:grid-cols-3">
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-ink-2 p-4 text-center sm:p-5">
             <img
-              class="mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-line bg-tinker/10 text-2xl font-extrabold text-tinker"
+              class="mx-auto h-16 w-16 rounded-full border border-line bg-tinker/10 object-cover sm:h-20 sm:w-20" alt=""
               src="assets/images/team/theopfp.png">
-            <h3 class="mt-5 text-lg font-bold">Theo</h3>
-            <p class="mt-1 text-sm text-mute">Founder • Chief Developer</p>
+            <h3 class="mt-4 text-base font-bold sm:mt-5 sm:text-lg">Theo</h3>
+            <p class="mt-1 mb-4 text-xs text-mute sm:text-sm">Founder • Chief Developer</p>
             <a href="mailto:theo@tinkermc.com"
-              class="mt-4 inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-sm font-medium text-mute transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
+              class="mt-auto inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-xs font-medium text-mute sm:text-sm transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
               aria-label="Contact Theo">
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3 7 9 6 9-6" />
-              </svg>
-              Contact Theo
+              <span class="tk-icon i-mail text-sm" aria-hidden="true"></span>
+              <span class="sm:hidden">Email</span><span class="hidden sm:inline">Contact Theo</span>
             </a>
           </article>
 
-          <article class="rounded-2xl border border-line bg-ink-2 p-5 text-center">
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-ink-2 p-4 text-center sm:p-5">
             <img
-              class="mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-line bg-tinker/10 text-2xl font-extrabold text-tinker"
+              class="mx-auto h-16 w-16 rounded-full border border-line bg-tinker/10 object-cover sm:h-20 sm:w-20" alt=""
               src="assets/images/team/joshpfp.webp">
-            <h3 class="mt-5 text-lg font-bold">Josh</h3>
-            <p class="mt-1 text-sm text-mute">QA Lead • Community Manager</p>
+            <h3 class="mt-4 text-base font-bold sm:mt-5 sm:text-lg">Josh</h3>
+            <p class="mt-1 mb-4 text-xs text-mute sm:text-sm">QA Lead • Finances</p>
             <a href="mailto:washy@tinkermc.com"
-              class="mt-4 inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-sm font-medium text-mute transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
+              class="mt-auto inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-xs font-medium text-mute sm:text-sm transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
               aria-label="Contact Josh">
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3 7 9 6 9-6" />
-              </svg>
-              Contact Josh
+              <span class="tk-icon i-mail text-sm" aria-hidden="true"></span>
+              <span class="sm:hidden">Email</span><span class="hidden sm:inline">Contact Josh</span>
             </a>
           </article>
 
-          <article class="rounded-2xl border border-line bg-ink-2 p-5 text-center">
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-ink-2 p-4 text-center sm:p-5">
             <img
-              class="mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-line bg-tinker/10 text-2xl font-extrabold text-tinker"
+              class="mx-auto h-16 w-16 rounded-full border border-line bg-tinker/10 object-cover sm:h-20 sm:w-20" alt=""
               src="assets/images/team/aidanpfp.png">
-            <h3 class="mt-5 text-lg font-bold">Aidan</h3>
-            <p class="mt-1 text-sm text-mute">UX/UI Designer • Community Manager</p>
+            <h3 class="mt-4 text-base font-bold sm:mt-5 sm:text-lg">Aidan</h3>
+            <p class="mt-1 mb-4 text-xs text-mute sm:text-sm">UX/UI Designer • Community Manager</p>
             <a href="mailto:acogan@tinkermc.com"
-              class="mt-4 inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-sm font-medium text-mute transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
+              class="mt-auto inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-xs font-medium text-mute sm:text-sm transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
               aria-label="Contact Aidan">
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3 7 9 6 9-6" />
-              </svg>
-              Contact Aidan
+              <span class="tk-icon i-mail text-sm" aria-hidden="true"></span>
+              <span class="sm:hidden">Email</span><span class="hidden sm:inline">Contact Aidan</span>
             </a>
           </article>
 
-          <article class="rounded-2xl border border-line bg-ink-2 p-5 text-center">
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-ink-2 p-4 text-center sm:p-5">
             <img
-              class="mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-line bg-tinker/10 text-2xl font-extrabold text-tinker"
+              class="mx-auto h-16 w-16 rounded-full border border-line bg-tinker/10 object-cover sm:h-20 sm:w-20" alt=""
               src="assets/images/team/phillippfp.webp">
-            <h3 class="mt-5 text-lg font-bold">Phillip</h3>
-            <p class="mt-1 text-sm text-mute">Lead Marketing</p>
+            <h3 class="mt-4 text-base font-bold sm:mt-5 sm:text-lg">Phillip</h3>
+            <p class="mt-1 mb-4 text-xs text-mute sm:text-sm">Lead Marketing</p>
             <a href="mailto:phillip@tinkermc.com"
-              class="mt-4 inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-sm font-medium text-mute transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
+              class="mt-auto inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-xs font-medium text-mute sm:text-sm transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
               aria-label="Contact Phillip">
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3 7 9 6 9-6" />
-              </svg>
-              Contact Phillip
+              <span class="tk-icon i-mail text-sm" aria-hidden="true"></span>
+              <span class="sm:hidden">Email</span><span class="hidden sm:inline">Contact Phillip</span>
             </a>
           </article>
 
-          <article class="rounded-2xl border border-line bg-ink-2 p-5 text-center">
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-ink-2 p-4 text-center sm:p-5">
             <img
-              class="mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-line bg-tinker/10 text-2xl font-extrabold text-tinker"
+              class="mx-auto h-16 w-16 rounded-full border border-line bg-tinker/10 object-cover sm:h-20 sm:w-20" alt=""
               src="assets/images/team/ryanpfp.jpg">
-            <h3 class="mt-5 text-lg font-bold">Ryan</h3>
-            <p class="mt-1 text-sm text-mute">Marketing • QA Tester</p>
+            <h3 class="mt-4 text-base font-bold sm:mt-5 sm:text-lg">Ryan</h3>
+            <p class="mt-1 mb-4 text-xs text-mute sm:text-sm">Marketing • QA</p>
             <a href="mailto:ryan@tinkermc.com"
-              class="mt-4 inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-sm font-medium text-mute transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
+              class="mt-auto inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-xs font-medium text-mute sm:text-sm transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
               aria-label="Contact Ryan">
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3 7 9 6 9-6" />
-              </svg>
-              Contact Ryan
+              <span class="tk-icon i-mail text-sm" aria-hidden="true"></span>
+              <span class="sm:hidden">Email</span><span class="hidden sm:inline">Contact Ryan</span>
             </a>
           </article>
 
-          <article class="rounded-2xl border border-line bg-ink-2 p-5 text-center">
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-ink-2 p-4 text-center sm:p-5">
             <img
-              class="mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-line bg-tinker/10 text-2xl font-extrabold text-tinker"
-              src="assets/images/team/tommypfp.webp">
-            <h3 class="mt-5 text-lg font-bold">Tommy</h3>
-            <p class="mt-1 text-sm text-mute">Lead Documentation</p>
-            <a href="mailto:tommy@tinkermc.com"
-              class="mt-4 inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-sm font-medium text-mute transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
-              aria-label="Contact Tommy">
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3 7 9 6 9-6" />
-              </svg>
-              Contact Tommy
+              class="mx-auto h-16 w-16 rounded-full border border-line bg-tinker/10 object-cover sm:h-20 sm:w-20" alt=""
+              src="assets/images/team/colepfp.jpg">
+            <h3 class="mt-4 text-base font-bold sm:mt-5 sm:text-lg">Cole</h3>
+            <p class="mt-1 mb-4 text-xs text-mute sm:text-sm">Lead Tester</p>
+            <a href="mailto:cole@tinkermc.com"
+              class="mt-auto inline-flex items-center gap-2 rounded-lg border border-line px-3 py-2 text-xs font-medium text-mute sm:text-sm transition hover:border-tinker hover:text-tinker focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tinker"
+              aria-label="Contact Cole">
+              <span class="tk-icon i-mail text-sm" aria-hidden="true"></span>
+              <span class="sm:hidden">Email</span><span class="hidden sm:inline">Contact Cole</span>
             </a>
           </article>
         </div>
@@ -553,16 +636,27 @@
         class="mx-auto flex max-w-[1180px] flex-col gap-6 px-5 py-10 text-sm text-mute md:flex-row md:items-center md:justify-between">
         <div>
           <a href="#top" class="flex items-center gap-2 text-base font-extrabold text-white">
-            <img src="assets/images/tinker/wrench.png" alt="" class="h-5 w-5" />Tinker
+            <img src="assets/images/tinker/wrench.png" alt="" class="h-5 w-5" />TinkerMC
           </a>
         </div>
-        <div class="flex flex-wrap gap-6">
-          <a href="#features" class="hover:text-white">Features</a>
-          <a href="#plus" class="hover:text-white">Plus</a>
-          <a href="#team" class="hover:text-white">Team</a>
-          <a href="#faq" class="hover:text-white">FAQ</a>
-          <a href="https://discord.gg/9G9H4HdtJx" class="hover:text-white">Discord</a>
-          <a href="https://www.youtube.com/@tinker-core-mc" class="hover:text-white">YouTube</a>
+        <div class="flex flex-wrap gap-x-6 gap-y-3">
+          <a href="#features" data-docs-link class="inline-flex items-center gap-1.5 hover:text-white"><span
+              class="tk-icon i-lightning-fill" aria-hidden="true"></span>Features</a>
+          <a href="#plans" class="inline-flex items-center gap-1.5 hover:text-white"><span
+              class="tk-icon i-plus-sparkle" aria-hidden="true"></span>Plans</a>
+          <a href="#team" class="inline-flex items-center gap-1.5 hover:text-white"><span
+              class="tk-icon i-people" aria-hidden="true"></span>Team</a>
+          <a href="#faq" class="inline-flex items-center gap-1.5 hover:text-white"><span
+              class="tk-icon i-question-mark" aria-hidden="true"></span>FAQ</a>
+          <a href="https://docs.tinkermc.com" data-docs-link class="inline-flex items-center gap-1.5 hover:text-white"><span
+              class="tk-icon data-docs-link i-menu-book" aria-hidden="true"></span>Docs</a>
+          <div class="verticalLine"></div>
+          <a href="https://discord.gg/9G9H4HdtJx" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 hover:text-white"><span class="tk-icon i-discord"
+              aria-hidden="true"></span>Discord</a>
+          <a href="https://www.youtube.com/@tinker-core-mc" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 hover:text-white"><span class="tk-icon i-youtube"
+              aria-hidden="true"></span>YouTube</a>
         </div>
       </div>
       <p class="border-t border-line px-5 py-5 text-center text-xs text-mute/70">
@@ -571,17 +665,185 @@
     </footer>
 
     <script>
+      const nav = document.querySelector("[data-nav]");
+
       // Mobile menu
       const btn = document.querySelector("[data-menu-button]");
       const menu = document.querySelector("[data-menu]");
-      btn.addEventListener("click", () => {
-        const open = menu.classList.toggle("hidden") === false;
+      const openIcon = btn.querySelector("[data-menu-open-icon]");
+      const closeIcon = btn.querySelector("[data-menu-close-icon]");
+      const setMenu = (open) => {
+        menu.classList.toggle("hidden", !open);
+        openIcon.classList.toggle("hidden", open);
+        closeIcon.classList.toggle("hidden", !open);
         btn.setAttribute("aria-expanded", String(open));
-      });
-      menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => menu.classList.add("hidden")));
+        btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        // Keep the menu readable over the hero even before scrolling
+        nav.classList.toggle("bg-ink/95", open);
+      };
+      btn.addEventListener("click", () => setMenu(menu.classList.contains("hidden")));
+      menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+      window.addEventListener("resize", () => { if (window.innerWidth >= 720) setMenu(false); });
+
+      // Docs links: docs.tinkermc.com in production. When you run the site on
+      // localhost, they point at the local docs instead (cd tinkermc-docs && npm run dev).
+      if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+        document.querySelectorAll("[data-docs-link]").forEach((a) => {
+          a.href = "http://localhost:5173" + new URL(a.href).pathname;
+        });
+      }
+
+      const consoleOutput = document.querySelector("[data-console-output]");
+      if (consoleOutput) {
+        // Add or edit entries here to change the animated sample log.
+        const consoleEntries = [
+          { time: "14:05:42", level: "INFO", message: "ECSV3 joined the game" },
+          { time: "14:06:13", level: "INFO", message: "gamertheo33 joined the game" },
+          { time: "14:06:48", level: "INFO", message: "JustPurple67 joined the game" },
+          { time: "14:07:02", level: "INFO", message: "CanBeGold: anyone online?" },
+          { time: "14:08:03", level: "WARN", message: "Can't keep up! Is the server overloaded?" },
+          { time: "14:08:29", level: "INFO", message: "Raptorclaw9 joined the game" },
+          { time: "14:09:10", level: "INFO", message: "Gracaliciouss joined the game" },
+          { time: "14:09:42", level: "INFO", message: "World backup started" },
+          { time: "14:10:15", level: "INFO", message: "Acogann joined the game" },
+          { time: "14:10:38", level: "INFO", message: "ECSV3 earned the advancement [Stone Age]" },
+          { time: "14:11:04", level: "INFO", message: "World backup completed" },
+          { time: "14:11:29", level: "INFO", message: "WaWa710: where is everyone?" },
+          { time: "14:12:03", level: "INFO", message: "Na_than24 joined the game" },
+          { time: "14:12:37", level: "INFO", message: "JRWashy14 joined the game" },
+          { time: "14:13:08", level: "WARN", message: "Player CanBeGold moved too quickly!" },
+          { time: "14:13:45", level: "INFO", message: "TomTomFX joined the game" },
+          { time: "14:14:02", level: "INFO", message: "JustPurple67: anyone ready for Build Battle?" },
+          { time: "14:14:31", level: "INFO", message: "Server TPS: 20.0" },
+          { time: "14:15:06", level: "INFO", message: "Raptorclaw9 earned the advancement [Getting an Upgrade]" },
+          { time: "14:15:42", level: "INFO", message: "Acogann: found a village!" },
+          { time: "14:16:19", level: "INFO", message: "gamertheo33 left the game" },
+          { time: "14:16:54", level: "WARN", message: "Low memory warning: 85% RAM usage" },
+          { time: "14:17:20", level: "INFO", message: "Gracaliciouss: anyone got spare diamonds?" },
+          { time: "14:17:48", level: "INFO", message: "CanBeGold earned the advancement [Monster Hunter]" },
+          { time: "14:18:13", level: "INFO", message: "Scheduled autosave started" },
+          { time: "14:18:46", level: "INFO", message: "Scheduled autosave completed" },
+          { time: "14:19:02", level: "INFO", message: "WaWa710 joined the game" },
+          { time: "14:19:39", level: "INFO", message: "JRWashy14: nice builds everyone" },
+          { time: "14:20:11", level: "WARN", message: "Can't keep up! Running 1200ms behind" },
+          { time: "14:20:47", level: "INFO", message: "Na_than24 left the game" },
+          { time: "14:21:08", level: "INFO", message: "Server TPS: 19.8" },
+          { time: "14:21:36", level: "INFO", message: "ECSV3: starting a survival world?" },
+          { time: "14:22:04", level: "INFO", message: "Acogann earned the advancement [Acquire Hardware]" },
+          { time: "14:22:41", level: "INFO", message: "TomTomFX joined the game" },
+          { time: "14:23:16", level: "ERROR", message: "Failed to load chunk at [124, -38]" },
+          { time: "14:23:49", level: "INFO", message: "Chunk successfully regenerated" },
+          { time: "14:24:10", level: "INFO", message: "Raptorclaw9: server seems laggy" },
+          { time: "14:24:44", level: "INFO", message: "CanBeGold left the game" },
+          { time: "14:25:03", level: "INFO", message: "World border initialized at 10000 blocks" },
+          { time: "14:25:38", level: "WARN", message: "Player TomTomFX experienced connection timeout" },
+          { time: "14:26:12", level: "INFO", message: "TomTomFX rejoined the game" },
+          { time: "14:26:49", level: "INFO", message: "Gracaliciouss: anyone want to go mining?" },
+          { time: "14:27:21", level: "INFO", message: "JustPurple67 left the game" },
+          { time: "14:27:55", level: "INFO", message: "Server TPS: 20.0" },
+          { time: "14:28:19", level: "INFO", message: "Daily rewards refreshed" },
+          { time: "14:28:20", level: "INFO", message: "do people actually read these?" },
+          { time: "14:28:53", level: "INFO", message: "CanBeGold joined the game" },
+          { time: "14:29:26", level: "INFO", message: "CanBeGold: back already" },
+          { time: "14:30:02", level: "WARN", message: "Too many entities in chunk [82, 19]" },
+          { time: "14:30:41", level: "INFO", message: "Entity cleanup completed: 42 entities removed" },
+          { time: "14:31:08", level: "INFO", message: "JRWashy14 earned the advancement [Sweet Dreams]" },
+          { time: "14:31:44", level: "INFO", message: "WaWa710 joined the game" },
+          { time: "14:32:17", level: "INFO", message: "ECSV3: meet at spawn" },
+          { time: "14:32:53", level: "ERROR", message: "Plugin EconomyPlus failed to respond" },
+          { time: "14:33:29", level: "INFO", message: "Plugin EconomyPlus successfully reloaded" },
+          { time: "14:34:01", level: "INFO", message: "Server TPS: 19.9" },
+          { time: "14:34:38", level: "INFO", message: "Na_than24 joined the game" },
+          { time: "14:35:12", level: "INFO", message: "Acogann: someone took my crafting table" },
+          { time: "14:35:49", level: "WARN", message: "Unusual packet received from player Raptorclaw9" },
+          { time: "14:36:23", level: "INFO", message: "CanBeGold earned the advancement [Diamonds!]" },
+          { time: "14:36:57", level: "INFO", message: "World backup started" },
+          { time: "14:37:31", level: "INFO", message: "World backup completed successfully" },
+          { time: "14:38:04", level: "INFO", message: "TomTomFX: build battle starts in 5 minutes" },
+          { time: "14:38:42", level: "INFO", message: "gamertheo33 joined the game" },
+          { time: "14:39:15", level: "INFO", message: "CanBeGold: finally got full diamond" },
+          { time: "14:39:49", level: "WARN", message: "Server memory usage above 90%" },
+          { time: "14:40:23", level: "INFO", message: "Garbage collection completed" },
+          { time: "14:40:58", level: "INFO", message: "Gracaliciouss left the game" },
+          { time: "14:41:34", level: "INFO", message: "Server TPS: 20.0" },
+          { time: "14:41:35", level: "INFO", message: "hola" },
+          { time: "14:42:09", level: "INFO", message: "Build Battle event initialized" },
+          { time: "14:42:45", level: "INFO", message: "Build Battle arena loaded successfully" },
+          { time: "14:43:18", level: "INFO", message: "10 players teleported to Build Battle arena" },
+          { time: "14:43:52", level: "INFO", message: "Build Battle begins in 60 seconds" },
+          { time: "14:44:27", level: "INFO", message: "Build Battle theme selected: Medieval Castle" },
+          { time: "14:45:03", level: "INFO", message: "Build Battle timer started: 10 minutes" },
+          { time: "14:45:39", level: "WARN", message: "Player WaWa710 disconnected unexpectedly" },
+          { time: "14:46:14", level: "INFO", message: "WaWa710 reconnected to the server" },
+          { time: "14:46:50", level: "INFO", message: "All players successfully loaded into arena" },
+          { time: "14:47:25", level: "INFO", message: "Server autosave completed" }
+        ];
+        const visibleLines = 4;
+        const makeConsoleLine = ({ time, level, message }) => {
+          const line = document.createElement("p");
+          line.className = `tk-console-line${level === "WARN" ? " text-amber-300" : ""}`;
+          const timestamp = document.createElement("span");
+          timestamp.className = "text-mute";
+          timestamp.textContent = `[${time}] `;
+          const source = document.createElement("span");
+          source.className = level === "WARN" ? "" : "text-tinker";
+          source.textContent = `[Server/${level}] `;
+          line.append(timestamp, source, document.createTextNode(message));
+          return line;
+        };
+
+        consoleOutput.replaceChildren(...consoleEntries.slice(0, visibleLines).map(makeConsoleLine));
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          let nextEntry = visibleLines;
+          window.setInterval(() => {
+            consoleOutput.appendChild(makeConsoleLine(consoleEntries[nextEntry]));
+            if (consoleOutput.children.length > visibleLines) consoleOutput.firstElementChild.remove();
+            nextEntry = (nextEntry + 1) % consoleEntries.length;
+          }, 1800);
+        }
+      }
+
+      const featureRequestForm = document.querySelector("[data-feature-request-form]");
+      if (featureRequestForm) {
+        const formOpenedAt = featureRequestForm.elements.formOpenedAt;
+        const submitButton = featureRequestForm.querySelector("[data-feature-request-submit]");
+        const status = featureRequestForm.querySelector("[data-feature-request-status]");
+        formOpenedAt.value = String(Date.now());
+
+        featureRequestForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+          const formData = new FormData(featureRequestForm);
+          if (Date.now() - Number(formOpenedAt.value) < 2500) {
+            status.textContent = "Please wait a moment before submitting.";
+            return;
+          }
+
+          submitButton.disabled = true;
+          status.textContent = "Submitting your request...";
+          try {
+            const response = await fetch("https://tinkermc-feature-request-api.canbegold.workers.dev/api/feature-request", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(Object.fromEntries(formData.entries())),
+            });
+            if (!response.ok) {
+              status.textContent = `Couldn't submit your request (HTTP ${response.status}). Please try again.`;
+              return;
+            }
+
+            featureRequestForm.reset();
+            formOpenedAt.value = String(Date.now());
+            status.textContent = "Thanks! Your feature request was submitted.";
+          } catch (error) {
+            console.error("Feature request submission failed.", error);
+            status.textContent = "Couldn't reach the feature request service. Check your connection and try again.";
+          } finally {
+            submitButton.disabled = false;
+          }
+        });
+      }
 
       // Solid nav once you scroll
-      const nav = document.querySelector("[data-nav]");
       const onScroll = () => {
         const s = window.scrollY > 8;
         nav.classList.toggle("bg-ink/80", s);
