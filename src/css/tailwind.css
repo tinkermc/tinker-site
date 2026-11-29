@@ -1573,7 +1573,7 @@ details.tk-faq[open] .tk-faq-icon {
     --icon: url("/assets/images/icons/subframe/people.svg");
   }
   .i-play-arrow {
-    --icon: url("/assets/images/icons/subframe/play-arrow.svg");
+    --icon: url("/assets/images/icons/subframe/round-play-arrow.svg");
   }
   .i-question-answer {
     --icon: url("/assets/images/icons/subframe/question-answer.svg");

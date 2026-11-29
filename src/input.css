@@ -236,7 +236,7 @@ details.tk-faq[open] .tk-faq-icon { transform: rotate(45deg); }
 .i-menu-book { --icon: url("/assets/images/icons/subframe/menu-book.svg"); }
 .i-open-in-new { --icon: url("/assets/images/icons/subframe/open-in-new.svg"); }
 .i-people { --icon: url("/assets/images/icons/subframe/people.svg"); }
-.i-play-arrow { --icon: url("/assets/images/icons/subframe/play-arrow.svg"); }
+.i-play-arrow { --icon: url("/assets/images/icons/subframe/round-play-arrow.svg"); }
 .i-question-answer { --icon: url("/assets/images/icons/subframe/question-answer.svg"); }
 .i-save-all { --icon: url("/assets/images/icons/subframe/save-all.svg"); }
 .i-send { --icon: url("/assets/images/icons/subframe/send.svg"); }
